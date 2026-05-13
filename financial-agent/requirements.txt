@@ -1,0 +1,7 @@
+# No external dependencies required.
+# Python 3.9+ stdlib only.
+#
+# Optional — only needed if you want LLM explanations:
+#   ANTHROPIC_API_KEY environment variable must be set.
+#   The prototype calls https://api.anthropic.com/v1/messages directly
+#   using urllib (stdlib), so no anthropic SDK package is required.

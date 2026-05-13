@@ -1,0 +1,144 @@
+{
+  "period": "2024-Q4",
+  "functional_currency": "USD",
+  "summary": {
+    "ACCEPTED": 7,
+    "REJECTED": 1,
+    "QUARANTINED": 2
+  },
+  "ingest_anomalies": [
+    "DUPLICATE TB ROW: account 6310 / USD appears more than once \u2014 rows will be summed",
+    "MISSING FX RATE: GBP has no 'period_end' rate \u2014 will fall back to period_average if available",
+    "ORPHAN TB ACCOUNTS (not in COA): 9999"
+  ],
+  "results": [
+    {
+      "entry_id": "JE-001",
+      "description": "Accrue Q4 bonus pool",
+      "status": "ACCEPTED",
+      "total_debit": 850000.0,
+      "total_credit": 850000.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-002",
+      "description": "Reclassify marketing spend wrongly booked to T&E",
+      "status": "REJECTED",
+      "total_debit": 28500.0,
+      "total_credit": 25000.0,
+      "balance_diff": 3500.0,
+      "issues": [
+        {
+          "severity": "ERROR",
+          "code": "UNBALANCED",
+          "message": "Debits (28,500.00) \u2260 Credits (25,000.00); out of balance by 3,500.00"
+        }
+      ],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-003",
+      "description": "FX revaluation of EUR cash balance to period-end rate",
+      "status": "ACCEPTED",
+      "total_debit": 11200.0,
+      "total_credit": 11200.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-004",
+      "description": "Bad debt provision top-up",
+      "status": "ACCEPTED",
+      "total_debit": 45000.0,
+      "total_credit": 45000.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-005",
+      "description": "Reclass conference travel from old code",
+      "status": "QUARANTINED",
+      "total_debit": 18500.0,
+      "total_credit": 18500.0,
+      "balance_diff": 0.0,
+      "issues": [
+        {
+          "severity": "ERROR",
+          "code": "ACCOUNT_NOT_FOUND",
+          "message": "Account 6315 ('Conf travel') does not exist in the Chart of Accounts"
+        }
+      ],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-006",
+      "description": "Depreciation catch-up \u2014 Q4",
+      "status": "ACCEPTED",
+      "total_debit": 215000.0,
+      "total_credit": 215000.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-007",
+      "description": "Deferred tax true-up",
+      "status": "ACCEPTED",
+      "total_debit": 38000.0,
+      "total_credit": 38000.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-008",
+      "description": "Intercompany settlement \u2014 UK sub",
+      "status": "QUARANTINED",
+      "total_debit": 320000.0,
+      "total_credit": 320000.0,
+      "balance_diff": 0.0,
+      "issues": [
+        {
+          "severity": "WARNING",
+          "code": "CIRCULAR_ENTRY",
+          "message": "Account 2170 is debited and credited for equal amounts (320,000.00) \u2014 net effect on this account is zero. This entry has no economic substance."
+        }
+      ],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-009",
+      "description": "Accrue legal fees for ongoing litigation",
+      "status": "ACCEPTED",
+      "total_debit": 75000.0,
+      "total_credit": 75000.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    },
+    {
+      "entry_id": "JE-010",
+      "description": "Reclass long-term debt current portion",
+      "status": "ACCEPTED",
+      "total_debit": 200000.0,
+      "total_credit": 200000.0,
+      "balance_diff": 0.0,
+      "issues": [],
+      "explanation": "",
+      "suggested_fix": ""
+    }
+  ]
+}
